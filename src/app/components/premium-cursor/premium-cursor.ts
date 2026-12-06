@@ -62,7 +62,7 @@ import { isPlatformBrowser } from '@angular/common';
       height: 36px;
       margin: -18px 0 0 -18px;
       border-radius: 999px;
-      border: 1px solid rgba(129, 140, 248, 0.55);
+      border: 1px solid color-mix(in srgb, var(--day-accent) 45%, transparent);
       transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
     }
     .cursor-label {

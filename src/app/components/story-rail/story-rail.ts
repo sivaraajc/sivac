@@ -19,7 +19,7 @@ import { LenisService } from '../../services/lenis.service';
             <span
               class="h-2 w-2 rounded-full transition"
               [class.bg-accent]="active() === chapter.id"
-              [class.shadow-[0_0_12px_rgba(34,211,238,0.8)]]="active() === chapter.id"
+              [class.shadow-[0_0_12px_rgba(100,255,218,0.5)]]="active() === chapter.id"
               [class.bg-text-dim]="active() !== chapter.id"
             ></span>
             <span class="max-w-0 overflow-hidden whitespace-nowrap font-mono text-[10px] uppercase tracking-[0.16em] text-text-dim opacity-0 transition-all duration-300 group-hover:max-w-[140px] group-hover:opacity-100"

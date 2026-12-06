@@ -26,19 +26,19 @@ export class DayThemeService {
     root.style.setProperty('--day-accent-2', palette.accent2);
     root.style.setProperty('--day-accent-3', palette.accent3);
     root.style.setProperty('--day-neon', palette.neon);
-    root.style.setProperty('--day-glow', `rgba(${rgb2.r}, ${rgb2.g}, ${rgb2.b}, 0.4)`);
-    root.style.setProperty('--day-border', `rgba(${rgb2.r}, ${rgb2.g}, ${rgb2.b}, 0.16)`);
-    root.style.setProperty('--day-border-strong', `rgba(${rgb2.r}, ${rgb2.g}, ${rgb2.b}, 0.28)`);
-    root.style.setProperty('--day-shadow-glow', `0 0 90px rgba(${rgb2.r}, ${rgb2.g}, ${rgb2.b}, 0.22)`);
-    root.style.setProperty('--day-btn-shadow', `0 12px 44px rgba(${rgb2.r}, ${rgb2.g}, ${rgb2.b}, 0.35)`);
-    root.style.setProperty('--day-selection', `rgba(${rgb2.r}, ${rgb2.g}, ${rgb2.b}, 0.35)`);
-    root.style.setProperty('--day-card-hover-border', `rgba(${rgb2.r}, ${rgb2.g}, ${rgb2.b}, 0.4)`);
-    root.style.setProperty('--day-ghost-hover-border', `rgba(${rgb2.r}, ${rgb2.g}, ${rgb2.b}, 0.45)`);
+    root.style.setProperty('--day-glow', `rgba(${rgb2.r}, ${rgb2.g}, ${rgb2.b}, 0.18)`);
+    root.style.setProperty('--day-border', `rgba(${rgb2.r}, ${rgb2.g}, ${rgb2.b}, 0.14)`);
+    root.style.setProperty('--day-border-strong', `rgba(${rgb2.r}, ${rgb2.g}, ${rgb2.b}, 0.22)`);
+    root.style.setProperty('--day-shadow-glow', `0 0 70px rgba(${rgb2.r}, ${rgb2.g}, ${rgb2.b}, 0.12)`);
+    root.style.setProperty('--day-btn-shadow', `0 10px 32px rgba(${rgb2.r}, ${rgb2.g}, ${rgb2.b}, 0.22)`);
+    root.style.setProperty('--day-selection', `rgba(${rgb2.r}, ${rgb2.g}, ${rgb2.b}, 0.22)`);
+    root.style.setProperty('--day-card-hover-border', `rgba(${rgb2.r}, ${rgb2.g}, ${rgb2.b}, 0.28)`);
+    root.style.setProperty('--day-ghost-hover-border', `rgba(${rgb2.r}, ${rgb2.g}, ${rgb2.b}, 0.32)`);
 
     const neonRgb = hexToRgb(palette.neon);
-    root.style.setProperty('--day-neon-bg', `rgba(${neonRgb.r}, ${neonRgb.g}, ${neonRgb.b}, 0.08)`);
-    root.style.setProperty('--day-neon-border', `rgba(${neonRgb.r}, ${neonRgb.g}, ${neonRgb.b}, 0.35)`);
-    root.style.setProperty('--day-neon-shadow', `0 0 30px rgba(${neonRgb.r}, ${neonRgb.g}, ${neonRgb.b}, 0.25)`);
+    root.style.setProperty('--day-neon-bg', `rgba(${neonRgb.r}, ${neonRgb.g}, ${neonRgb.b}, 0.06)`);
+    root.style.setProperty('--day-neon-border', `rgba(${neonRgb.r}, ${neonRgb.g}, ${neonRgb.b}, 0.26)`);
+    root.style.setProperty('--day-neon-shadow', `0 0 24px rgba(${neonRgb.r}, ${neonRgb.g}, ${neonRgb.b}, 0.14)`);
   }
 }
 

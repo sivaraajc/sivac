@@ -26,7 +26,7 @@ import {
   template: `
     <section id="home" class="relative z-10 flex min-h-[100svh] items-center overflow-hidden pt-28 pb-20">
       <div
-        class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_25%_15%,rgba(124,58,237,0.18),transparent_45%),radial-gradient(ellipse_at_80%_55%,rgba(6,182,212,0.12),transparent_50%),radial-gradient(ellipse_at_50%_90%,rgba(255,77,141,0.08),transparent_45%)]"
+        class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_25%_15%,rgba(100,255,218,0.1),transparent_45%),radial-gradient(ellipse_at_80%_55%,rgba(82,163,150,0.08),transparent_50%)]"
       ></div>
 
       <div class="container-premium relative grid items-center gap-12 xl:grid-cols-[1.05fr_0.95fr]">
@@ -148,11 +148,10 @@ import {
       height: 100%;
       overflow: hidden;
       border-radius: 50%;
-      border: 2px solid rgba(168, 85, 247, 0.45);
+      border: 2px solid rgba(100, 255, 218, 0.35);
       box-shadow:
-        0 0 0 8px rgba(124, 58, 237, 0.12),
-        0 0 60px rgba(124, 58, 237, 0.45),
-        0 0 100px rgba(6, 182, 212, 0.2);
+        0 0 0 8px rgba(100, 255, 218, 0.08),
+        0 0 48px rgba(82, 163, 150, 0.22);
     }
     .avatar-ring {
       position: absolute;
@@ -182,14 +181,14 @@ import {
       transform: translateX(-50%);
       white-space: nowrap;
       border-radius: 999px;
-      border: 1px solid rgba(168, 85, 247, 0.35);
-      background: rgba(5, 8, 22, 0.88);
+      border: 1px solid rgba(100, 255, 218, 0.22);
+      background: rgba(10, 25, 47, 0.92);
       backdrop-filter: blur(12px);
       padding: 0.45rem 0.9rem;
       font-family: var(--font-mono);
       font-size: 10px;
       letter-spacing: 0.06em;
-      color: #94a3b8;
+      color: #8892b0;
     }
     .pulse-dot {
       width: 7px;
@@ -205,13 +204,13 @@ import {
       top: 50%;
       z-index: 1;
       border-radius: 999px;
-      border: 1px solid rgba(168, 85, 247, 0.3);
-      background: rgba(10, 15, 31, 0.92);
+      border: 1px solid rgba(100, 255, 218, 0.22);
+      background: rgba(17, 34, 64, 0.92);
       padding: 0.35rem 0.7rem;
       font-family: var(--font-mono);
       font-size: 10px;
       color: var(--day-accent);
-      box-shadow: 0 0 24px rgba(124, 58, 237, 0.2);
+      box-shadow: 0 0 18px rgba(82, 163, 150, 0.15);
       animation: orbit linear infinite;
       white-space: nowrap;
     }
@@ -222,7 +221,7 @@ import {
       align-items: flex-start;
       justify-content: center;
       border-radius: 999px;
-      border: 1px solid rgba(168, 85, 247, 0.4);
+      border: 1px solid rgba(100, 255, 218, 0.28);
       padding-top: 6px;
     }
     .scroll-wheel {

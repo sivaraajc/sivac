@@ -30,7 +30,7 @@ import { Component, ChangeDetectionStrategy } from '@angular/core';
       height: 58vw;
       border-radius: 50%;
       filter: blur(90px);
-      opacity: 0.38;
+      opacity: 0.24;
       animation: drift 20s ease-in-out infinite alternate;
       will-change: transform;
     }
@@ -118,12 +118,12 @@ import { Component, ChangeDetectionStrategy } from '@angular/core';
       background-image:
         radial-gradient(1.5px 1.5px at 12% 18%, rgba(248, 250, 252, 0.7), transparent),
         radial-gradient(1px 1px at 28% 42%, rgba(248, 250, 252, 0.5), transparent),
-        radial-gradient(1.5px 1.5px at 46% 12%, rgba(168, 85, 247, 0.7), transparent),
-        radial-gradient(1px 1px at 62% 58%, rgba(6, 182, 212, 0.6), transparent),
-        radial-gradient(1.5px 1.5px at 78% 24%, rgba(248, 250, 252, 0.55), transparent),
-        radial-gradient(1px 1px at 88% 72%, rgba(255, 77, 141, 0.5), transparent),
-        radial-gradient(1px 1px at 8% 78%, rgba(248, 250, 252, 0.4), transparent),
-        radial-gradient(1.5px 1.5px at 54% 86%, rgba(124, 58, 237, 0.55), transparent);
+        radial-gradient(1.5px 1.5px at 46% 12%, rgba(100, 255, 218, 0.45), transparent),
+        radial-gradient(1px 1px at 62% 58%, rgba(136, 146, 176, 0.5), transparent),
+        radial-gradient(1.5px 1.5px at 78% 24%, rgba(248, 250, 252, 0.45), transparent),
+        radial-gradient(1px 1px at 88% 72%, rgba(100, 255, 218, 0.35), transparent),
+        radial-gradient(1px 1px at 8% 78%, rgba(248, 250, 252, 0.35), transparent),
+        radial-gradient(1.5px 1.5px at 54% 86%, rgba(82, 163, 150, 0.4), transparent);
       animation: twinkle 6s ease-in-out infinite alternate;
     }
     .shoot {

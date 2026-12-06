@@ -11,7 +11,7 @@ import { isPlatformBrowser } from '@angular/common';
         class="pointer-events-none fixed z-[60] hidden h-56 w-56 -translate-x-1/2 -translate-y-1/2 rounded-full md:block"
         [style.left.px]="x()"
         [style.top.px]="y()"
-        style="background: radial-gradient(circle, rgba(45,212,191,0.16), transparent 70%); mix-blend-mode: screen;"
+        style="background: radial-gradient(circle, rgba(100,255,218,0.14), transparent 70%); mix-blend-mode: screen;"
         aria-hidden="true"
       ></div>
     }

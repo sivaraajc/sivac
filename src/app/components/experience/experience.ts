@@ -57,7 +57,7 @@ import { RevealDirective } from '../../directives/reveal.directive';
       bottom: 0;
       width: 2px;
       background: linear-gradient(180deg, var(--day-accent-2), var(--day-accent), var(--day-neon));
-      box-shadow: 0 0 18px rgba(124, 58, 237, 0.55);
+      box-shadow: 0 0 14px rgba(100, 255, 218, 0.35);
       border-radius: 999px;
     }
     .timeline-dot {
@@ -68,8 +68,8 @@ import { RevealDirective } from '../../directives/reveal.directive';
       height: 14px;
       border-radius: 50%;
       border: 2px solid var(--day-accent-3);
-      background: #050816;
-      box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.2), 0 0 24px rgba(6, 182, 212, 0.55);
+      background: #0a192f;
+      box-shadow: 0 0 0 4px rgba(100, 255, 218, 0.12), 0 0 20px rgba(82, 163, 150, 0.35);
       animation: floatDot 3s ease-in-out infinite;
     }
     @media (min-width: 768px) {

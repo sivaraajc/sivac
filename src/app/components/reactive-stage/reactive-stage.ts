@@ -47,7 +47,7 @@ import { isPlatformBrowser } from '@angular/common';
       left: var(--mx);
       top: var(--my);
       transform: translate(-50%, -50%);
-      background: radial-gradient(circle, rgba(124, 58, 237, 0.18), transparent 65%);
+      background: radial-gradient(circle, rgba(100, 255, 218, 0.12), transparent 65%);
       transition: left 0.35s ease, top 0.35s ease;
       filter: blur(8px);
     }
@@ -55,9 +55,8 @@ import { isPlatformBrowser } from '@angular/common';
       position: absolute;
       inset: -20%;
       background:
-        radial-gradient(circle at 20% 80%, rgba(255, 77, 141, 0.12), transparent 40%),
-        radial-gradient(circle at 80% 20%, rgba(6, 182, 212, 0.12), transparent 42%),
-        radial-gradient(circle at 50% 50%, rgba(168, 85, 247, 0.08), transparent 50%);
+        radial-gradient(circle at 20% 80%, rgba(100, 255, 218, 0.08), transparent 40%),
+        radial-gradient(circle at 80% 20%, rgba(82, 163, 150, 0.07), transparent 42%);
       transform: translate3d(0, calc(var(--scroll) * -0.15px), 0);
       will-change: transform;
     }
@@ -65,8 +64,8 @@ import { isPlatformBrowser } from '@angular/common';
       position: absolute;
       inset: 0;
       background-image:
-        linear-gradient(rgba(124, 58, 237, 0.06) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(6, 182, 212, 0.05) 1px, transparent 1px);
+        linear-gradient(rgba(100, 255, 218, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(82, 163, 150, 0.04) 1px, transparent 1px);
       background-size: 72px 72px;
       mask-image: radial-gradient(ellipse at var(--mx) var(--my), black 10%, transparent 70%);
       transform: perspective(800px) rotateX(calc(var(--scroll) * 0.002deg));
@@ -74,8 +73,8 @@ import { isPlatformBrowser } from '@angular/common';
     .particle {
       position: absolute;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(168, 85, 247, 0.9), transparent 70%);
-      box-shadow: 0 0 12px rgba(6, 182, 212, 0.45);
+      background: radial-gradient(circle, rgba(100, 255, 218, 0.75), transparent 70%);
+      box-shadow: 0 0 10px rgba(82, 163, 150, 0.35);
       animation: particleFloat ease-in-out infinite;
       opacity: 0.55;
     }

@@ -47,8 +47,8 @@ const DEFAULT_LIMIT = 100;
         background: rgba(255, 255, 255, 0.06);
       }
       .limit-picker button.is-active {
-        color: #050816;
-        background: var(--day-accent, #4ecdc4);
+        color: #0a192f;
+        background: var(--day-accent, #64ffda);
         font-weight: 600;
       }
       .visitor-meta {

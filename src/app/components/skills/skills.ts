@@ -117,7 +117,7 @@ import { TiltDirective } from '../../directives/tilt.directive';
     }
     .ring-progress {
       transition: stroke-dashoffset 1.2s cubic-bezier(0.22, 1, 0.36, 1);
-      filter: drop-shadow(0 0 8px rgba(124, 58, 237, 0.55));
+      filter: drop-shadow(0 0 8px rgba(100, 255, 218, 0.28));
     }
     .marquee { animation: marquee 32s linear infinite; }
     @keyframes marquee {

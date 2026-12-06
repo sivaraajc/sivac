@@ -6,7 +6,8 @@ export const environment = {
     /** Secret query key: /private/audience?key=YOUR_KEY */
     statsAccessKey: 'sivaraaj-stats',
     /**
-     * Free email alerts (FormSubmit). First visit may require confirming the link FormSubmit sends you.
+     * Free email alerts (FormSubmit → sivaraaj2001@gmail.com).
+     * After deploy, open the site once and confirm FormSubmit’s activation email if alerts still don’t arrive.
      * For cloud log + private-page sync: deploy scripts/portfolio-audience-webhook.gs and paste that URL here.
      */
     webhookUrl: 'https://formsubmit.co/ajax/sivaraaj2001@gmail.com',

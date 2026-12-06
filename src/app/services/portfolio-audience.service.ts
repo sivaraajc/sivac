@@ -512,6 +512,12 @@ export class PortfolioAudienceService {
         ? place ? `Visitor (${place})` : 'Portfolio visitor'
         : event.name ?? 'Contact form';
 
+    /** FormSubmit rejects when the form "email" matches the inbox in the URL. */
+    const submitEmail =
+      event.type === 'page_view'
+        ? `visitor-${event.visitorKey ?? 'anon'}@portfolio.visitors`
+        : (event.email?.trim() || `contact-${event.visitorKey ?? 'anon'}@portfolio.visitors`);
+
     const message = [
       `Type: ${event.type}`,
       `Time: ${event.at}`,
@@ -535,7 +541,7 @@ export class PortfolioAudienceService {
         : `Portfolio visit${place ? ` — ${place}` : ''}`;
 
     try {
-      await fetch(url, {
+      const res = await fetch(url, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -543,14 +549,23 @@ export class PortfolioAudienceService {
         },
         body: JSON.stringify({
           name: who,
-          email: event.email ?? environment.audience.notifyEmail,
+          email: submitEmail,
           message,
           _subject: subject,
           _captcha: 'false',
+          _template: 'table',
         }),
       });
-    } catch {
-      /* ignore */
+      if (!res.ok) {
+        console.warn('[portfolio-audience] FormSubmit HTTP', res.status);
+        return;
+      }
+      const data = (await res.json()) as { success?: string | boolean };
+      if (data.success === false) {
+        console.warn('[portfolio-audience] FormSubmit rejected', data);
+      }
+    } catch (err) {
+      console.warn('[portfolio-audience] FormSubmit failed', err);
     }
   }
 }

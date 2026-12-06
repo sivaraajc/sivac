@@ -49,7 +49,7 @@ const MAX_VISIBLE_MS = 1400;
       z-index: 100;
       display: grid;
       place-items: center;
-      background: #050816;
+      background: #0a192f;
       transition: opacity 0.45s ease, visibility 0.45s ease;
     }
     .loader-exit {
@@ -61,8 +61,8 @@ const MAX_VISIBLE_MS = 1400;
       position: absolute;
       inset: 0;
       background-image:
-        linear-gradient(rgba(124, 58, 237, 0.08) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(6, 182, 212, 0.06) 1px, transparent 1px);
+        linear-gradient(rgba(100, 255, 218, 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(82, 163, 150, 0.05) 1px, transparent 1px);
       background-size: 48px 48px;
       mask-image: radial-gradient(circle at center, black, transparent 75%);
       animation: gridPulse 2.4s ease-in-out infinite;
@@ -73,8 +73,8 @@ const MAX_VISIBLE_MS = 1400;
       height: 120px;
       margin: 0 auto 1.5rem;
       border-radius: 50%;
-      border: 1px solid rgba(168, 85, 247, 0.35);
-      box-shadow: 0 0 60px rgba(124, 58, 237, 0.35), inset 0 0 30px rgba(6, 182, 212, 0.15);
+      border: 1px solid rgba(100, 255, 218, 0.22);
+      box-shadow: 0 0 48px rgba(82, 163, 150, 0.18), inset 0 0 24px rgba(100, 255, 218, 0.08);
       animation: spinRing 2.2s linear infinite;
       position: relative;
     }

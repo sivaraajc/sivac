@@ -132,20 +132,20 @@ interface ChatLine {
       width: 58px;
       height: 58px;
       border-radius: 999px;
-      border: 1px solid rgba(168, 85, 247, 0.45);
+      border: 1px solid rgba(100, 255, 218, 0.32);
       background:
-        radial-gradient(circle at 30% 25%, rgba(168, 85, 247, 0.55), transparent 45%),
-        linear-gradient(145deg, #151b33, #070a14);
-      color: #e9d5ff;
+        radial-gradient(circle at 30% 25%, rgba(100, 255, 218, 0.35), transparent 45%),
+        linear-gradient(145deg, #112240, #0a192f);
+      color: #ccd6f6;
       box-shadow:
-        0 12px 40px rgba(124, 58, 237, 0.35),
-        0 0 0 1px rgba(6, 182, 212, 0.12);
+        0 12px 36px rgba(82, 163, 150, 0.22),
+        0 0 0 1px rgba(100, 255, 218, 0.1);
       transition: transform 0.35s ease, box-shadow 0.35s ease;
     }
     .orb:hover { transform: scale(1.06); }
     .orb-open {
-      border-color: rgba(6, 182, 212, 0.55);
-      box-shadow: 0 14px 48px rgba(6, 182, 212, 0.35);
+      border-color: rgba(100, 255, 218, 0.45);
+      box-shadow: 0 14px 42px rgba(82, 163, 150, 0.28);
     }
     .orb-speaking {
       animation: orbPulse 1.1s ease-in-out infinite;
@@ -154,7 +154,7 @@ interface ChatLine {
       position: absolute;
       inset: -10px;
       border-radius: 999px;
-      background: radial-gradient(circle, rgba(124, 58, 237, 0.4), transparent 68%);
+      background: radial-gradient(circle, rgba(100, 255, 218, 0.28), transparent 68%);
       animation: pulse 2.4s ease-in-out infinite;
       z-index: -1;
     }
@@ -162,7 +162,7 @@ interface ChatLine {
       position: absolute;
       inset: -3px;
       border-radius: 999px;
-      border: 1px dashed rgba(6, 182, 212, 0.35);
+      border: 1px dashed rgba(100, 255, 218, 0.28);
       animation: spinSlow 10s linear infinite;
     }
     .orb-core {
@@ -184,26 +184,26 @@ interface ChatLine {
       width: 2px;
       height: 6px;
       border-radius: 2px;
-      background: linear-gradient(#06b6d4, #a855f7);
+      background: linear-gradient(#64ffda, #52a396);
       animation: bar 0.7s ease-in-out infinite;
     }
     .panel {
       border-radius: 22px;
-      border: 1px solid rgba(168, 85, 247, 0.28);
+      border: 1px solid rgba(100, 255, 218, 0.2);
       background:
-        linear-gradient(160deg, rgba(18, 24, 48, 0.96), rgba(7, 10, 22, 0.94));
+        linear-gradient(160deg, rgba(17, 34, 64, 0.96), rgba(10, 25, 47, 0.94));
       backdrop-filter: blur(28px);
       box-shadow:
         0 28px 80px rgba(0, 0, 0, 0.55),
-        0 0 60px rgba(124, 58, 237, 0.18),
+        0 0 48px rgba(82, 163, 150, 0.12),
         inset 0 1px 0 rgba(255, 255, 255, 0.06);
     }
     .panel-glow {
       position: absolute;
       inset: 0;
       background:
-        radial-gradient(ellipse at 80% 0%, rgba(124, 58, 237, 0.22), transparent 45%),
-        radial-gradient(ellipse at 10% 90%, rgba(6, 182, 212, 0.12), transparent 40%);
+        radial-gradient(ellipse at 80% 0%, rgba(100, 255, 218, 0.12), transparent 45%),
+        radial-gradient(ellipse at 10% 90%, rgba(82, 163, 150, 0.08), transparent 40%);
       pointer-events: none;
     }
     .stage {
@@ -214,7 +214,7 @@ interface ChatLine {
       border-radius: 18px;
       border: 1px solid rgba(255, 255, 255, 0.06);
       background:
-        linear-gradient(135deg, rgba(124, 58, 237, 0.12), rgba(6, 182, 212, 0.06));
+        linear-gradient(135deg, rgba(100, 255, 218, 0.08), rgba(17, 34, 64, 0.5));
     }
     .stage-sphere {
       position: relative;
@@ -222,9 +222,9 @@ interface ChatLine {
       height: 72px;
       border-radius: 50%;
       background:
-        radial-gradient(circle at 32% 28%, #c4b5fd, #7c3aed 42%, #1e1b4b 78%);
+        radial-gradient(circle at 32% 28%, #8aebd8, #52a396 42%, #0a192f 78%);
       box-shadow:
-        0 10px 30px rgba(124, 58, 237, 0.45),
+        0 10px 28px rgba(82, 163, 150, 0.28),
         inset -8px -10px 20px rgba(0, 0, 0, 0.35),
         inset 6px 8px 16px rgba(255, 255, 255, 0.2);
       flex-shrink: 0;
@@ -246,13 +246,13 @@ interface ChatLine {
       inset: -8px;
       border-radius: 50%;
       border: 1px solid transparent;
-      border-top-color: rgba(6, 182, 212, 0.7);
-      border-right-color: rgba(255, 77, 141, 0.35);
+      border-top-color: rgba(100, 255, 218, 0.55);
+      border-right-color: rgba(136, 146, 176, 0.35);
       animation: spinSlow 4s linear infinite;
     }
     .sphere-orbit-2 {
       inset: -14px;
-      border-top-color: rgba(168, 85, 247, 0.55);
+      border-top-color: rgba(82, 163, 150, 0.45);
       animation-duration: 7s;
       animation-direction: reverse;
     }
@@ -270,30 +270,30 @@ interface ChatLine {
     }
     .bubble-ai {
       margin-right: 1.25rem;
-      background: linear-gradient(135deg, rgba(6, 182, 212, 0.14), rgba(124, 58, 237, 0.12));
-      border: 1px solid rgba(6, 182, 212, 0.18);
-      color: #f8fafc;
+      background: linear-gradient(135deg, rgba(100, 255, 218, 0.1), rgba(17, 34, 64, 0.4));
+      border: 1px solid rgba(100, 255, 218, 0.16);
+      color: #ccd6f6;
     }
     .bubble-user {
       margin-left: 1.25rem;
-      background: rgba(255, 77, 141, 0.1);
-      border: 1px solid rgba(255, 77, 141, 0.2);
-      color: #fce7f3;
+      background: rgba(136, 146, 176, 0.12);
+      border: 1px solid rgba(136, 146, 176, 0.22);
+      color: #e6f1ff;
     }
     .chip {
       border-radius: 999px;
-      border: 1px solid rgba(168, 85, 247, 0.25);
+      border: 1px solid rgba(100, 255, 218, 0.2);
       background: rgba(255, 255, 255, 0.03);
       padding: 0.3rem 0.75rem;
       font-family: var(--font-mono);
       font-size: 10px;
-      color: #94a3b8;
+      color: #8892b0;
       transition: border-color 0.2s, color 0.2s, background 0.2s;
     }
     .chip:hover {
-      border-color: rgba(6, 182, 212, 0.45);
-      color: #67e8f9;
-      background: rgba(6, 182, 212, 0.08);
+      border-color: rgba(100, 255, 218, 0.38);
+      color: #64ffda;
+      background: rgba(100, 255, 218, 0.06);
     }
     @keyframes pulse {
       0%, 100% { transform: scale(0.9); opacity: 0.5; }
@@ -420,8 +420,8 @@ export class AiOrb {
       this.lenis.scrollTo('#contact');
       this.speak('Happy to connect. Scroll to contact.');
     } else if (key.includes('aesthetic') || key.includes('design') || key.includes('color')) {
-      reply = `Design system: deep night #050816, violet #7C3AED, cyan #06B6D4, neon pink #FF4D8D — glass, aurora, soft glow, Space Grotesk + Sora.`;
-      this.speak('The palette blends violet, cyan, and neon pink on a deep night canvas.');
+      reply = `Design system: navy #0a192f, slate text #ccd6f6 / #8892b0, accent mint #64ffda — glass, aurora, soft glow, Space Grotesk + Sora.`;
+      this.speak('Navy background with mint accent — the standard polished developer portfolio look.');
     } else if (key.includes('matrix')) {
       this.mode.toggleMatrix();
       reply = this.mode.matrixMode()

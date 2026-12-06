@@ -145,9 +145,8 @@ import { SocialIcon } from '../../shared/social-icon/social-icon';
       position: absolute;
       inset: 0;
       background:
-        radial-gradient(ellipse at 20% 80%, rgba(124, 58, 237, 0.18), transparent 40%),
-        radial-gradient(ellipse at 80% 70%, rgba(6, 182, 212, 0.12), transparent 42%),
-        radial-gradient(ellipse at 50% 100%, rgba(255, 77, 141, 0.1), transparent 45%);
+        radial-gradient(ellipse at 20% 80%, rgba(100, 255, 218, 0.1), transparent 40%),
+        radial-gradient(ellipse at 80% 70%, rgba(82, 163, 150, 0.08), transparent 42%);
       animation: wavePulse 10s ease-in-out infinite alternate;
     }
     .field {
@@ -180,8 +179,8 @@ import { SocialIcon } from '../../shared/social-icon/social-icon';
     .field textarea:focus,
     .field input:not(:placeholder-shown),
     .field textarea:not(:placeholder-shown) {
-      border-color: rgba(168, 85, 247, 0.5);
-      box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.12);
+      border-color: rgba(100, 255, 218, 0.4);
+      box-shadow: 0 0 0 3px rgba(100, 255, 218, 0.1);
     }
     .field input:focus + label,
     .field textarea:focus + label,
@@ -209,17 +208,17 @@ import { SocialIcon } from '../../shared/social-icon/social-icon';
       transition: 0.3s ease;
     }
     .social:hover {
-      border-color: rgba(168, 85, 247, 0.5);
+      border-color: rgba(100, 255, 218, 0.35);
       color: var(--day-accent-3);
       transform: translateY(-2px);
-      box-shadow: 0 0 24px rgba(124, 58, 237, 0.25);
+      box-shadow: 0 0 20px rgba(82, 163, 150, 0.18);
     }
     .success-stage {
       position: relative;
       overflow: hidden;
       border-radius: 16px;
-      border: 1px solid rgba(168, 85, 247, 0.35);
-      background: rgba(124, 58, 237, 0.08);
+      border: 1px solid rgba(100, 255, 218, 0.25);
+      background: rgba(100, 255, 218, 0.06);
       padding: 1rem;
     }
     .plane {
